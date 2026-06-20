@@ -6,6 +6,13 @@
     "configurations": [
         {
             "type": "java",
+            "name": "MainPiaraan",
+            "request": "launch",
+            "mainClass": "pertemuan9.MainPiaraan",
+            "projectName": "pratikumpbo(a2)_c6d1c595"
+        },
+        {
+            "type": "java",
             "name": "CoercionDemo",
             "request": "launch",
             "mainClass": "pertemuan6.CoercionDemo",
